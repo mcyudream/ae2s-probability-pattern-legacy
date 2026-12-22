@@ -1,12 +1,12 @@
 # Cleanroom 0.4.0 正式版成品验收
 
-日期：2026-11-05。成品：`ae2s-probability-pattern-legacy-1.0.2.jar`。
+日期：2026-12-22。成品：`ae2s-probability-pattern-legacy-1.0.3.jar`。
 
-SHA-256：`bc663fffdf69c8433a84fd31f9af8e7de5d0266b3e3985a2b83de47156a044c5`。
+SHA-256：`ca38818c4b678b08546b25ca97ca828d9aa56e4e3060ac53b507f7ecc7d231b2`。
 
 使用官方 Cleanroom **0.4.0（无 `-alpha`）** 安装器配方及原版 Minecraft 1.12.2 安装文件，
-Java **25.0.5**，AE2S **1.1.0+a47dfe029**。运行 classpath 没有 userdev 或 MCP 开发游戏包。
-各场景的 `runtime.json` 固定实际启动命令、库哈希和安装包哈希。
+Java **25.0.5**，AE2S / Supergiant **1.2.6**。运行 classpath 没有 userdev 或 MCP 开发游戏包。
+各场景的 `runtime.json` 记录安装器、实际加载的运行库和安装包哈希；公开记录不含本机启动命令。
 
 | 场景 | 核心玩法 | 额外覆盖 | 结果 |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ Java **25.0.5**，AE2S **1.1.0+a47dfe029**。运行 classpath 没有 userdev 或
 新增真实客户端断言在旧版 1.0.1 主 JAR 上准确失败，见
 [预期失败记录](regressions/item-names-1.0.1/result.json) 和
 [旧版运行环境](regressions/item-names-1.0.1/runtime.json)。
-1.0.2 四组验收均通过；有 / 无 Ponder 的客户端分别在 `en_us` 和 `zh_cn` 检查空白样板、
+该名称修复从 1.0.2 延续，1.0.3 的有 / 无 Ponder 客户端分别在 `en_us` 和 `zh_cn` 检查空白样板、
 已编码样板、有线和无线终端的 `ItemStack.getDisplayName()` 及提示框首行，断言完整显示文本。
 检查结果和正确名称保存在各客户端 `gameplay/report.json` 中。
 

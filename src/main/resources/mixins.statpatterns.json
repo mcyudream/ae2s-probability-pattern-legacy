@@ -6,6 +6,7 @@
   "plugin": "com.tz.statpatterns.core.MixinSelection",
   "mixins": [
     "CraftingCalculationMixin",
+    "GraphBuilderMixin",
     "CraftingTreeNodeMixin",
     "CraftingServiceMixin",
     "PatternProviderMixin",

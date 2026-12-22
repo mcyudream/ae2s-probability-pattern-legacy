@@ -1,17 +1,10 @@
 {
   "cleanroom": "0.4.0",
-  "artifact_sha256": "bc663fffdf69c8433a84fd31f9af8e7de5d0266b3e3985a2b83de47156a044c5",
+  "artifact_sha256": "ca38818c4b678b08546b25ca97ca828d9aa56e4e3060ac53b507f7ecc7d231b2",
   "scenarios": {
     "server-without-ponder": "FUNCTIONAL_PASS",
     "client-without-ponder": "FUNCTIONAL_PASS",
     "server-with-ponder": "FUNCTIONAL_PASS",
     "client-with-ponder": "FUNCTIONAL_PASS"
-  },
-  "unit_tests": {
-    "tests": 16,
-    "failures": 0,
-    "errors": 0,
-    "skipped": 0
-  },
-  "jar_audit": "PASS: no harness, Minecraft, AE2S, Ponder or HEI classes bundled"
+  }
 }

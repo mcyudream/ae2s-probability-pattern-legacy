@@ -5,17 +5,20 @@
   "cleanroom_userdev": "0.7.14-alpha",
   "cleanroom_installer_sha256": "882435d851a51e14b802e0a9384e4a05cfbb3890fca435c40c494af75e5a166f",
   "ae2s": {
-    "version": "1.1.0+a47dfe029",
-    "source_commit": "a47dfe029305eead8750fbaa7c79a538e1a481ba",
+    "version": "1.2.6",
+    "source_commit": "f7163ec20ca9c02787bae5dd899896a3a5f355cf",
     "modid": "ae2",
     "identity": "https://www.mcmod.cn/class/28382.html",
+    "release": "https://github.com/FormlessDragon/Applied-Energistics-2-Supergiant/releases/tag/v1.2.6",
     "runtime": {
-      "file": "AppliedEnergistics2-Supergiant-1.1.0+a47dfe029.jar",
-      "sha256": "7d82003578a820bf3dce121d98fd08911c8e5dcbe558e6158f6cc18558e98233"
+      "file": "AppliedEnergistics2-Supergiant-1.2.6.jar",
+      "url": "https://github.com/FormlessDragon/Applied-Energistics-2-Supergiant/releases/download/v1.2.6/AppliedEnergistics2-Supergiant-1.2.6.jar",
+      "sha256": "fcbac8727c19411100ab8c14755119b7c61a0b678c2e6f777da848718019815d"
     },
     "dev": {
-      "file": "AppliedEnergistics2-Supergiant-1.1.0+a47dfe029-dev.jar",
-      "sha256": "c7fc3c90220dd1d6eaed2ae51cfb45c2ad95b99f65af4d60e1f579b168330ce5"
+      "file": "AppliedEnergistics2-Supergiant-1.2.6-dev.jar",
+      "url": "https://github.com/FormlessDragon/Applied-Energistics-2-Supergiant/releases/download/v1.2.6/AppliedEnergistics2-Supergiant-1.2.6-dev.jar",
+      "sha256": "be0ed3d9608570c28a7158f817521a6b2c40c4afa6cec485a894b8949a1926e6"
     }
   },
   "ponder": {

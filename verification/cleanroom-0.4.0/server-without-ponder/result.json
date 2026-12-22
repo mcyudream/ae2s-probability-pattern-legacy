@@ -9,7 +9,7 @@
     "result": "PASS",
     "cleanroom": "0.4.0",
     "java": "25.0.5",
-    "ae2s": "1.1.0+a47dfe029",
+    "ae2s": "1.2.6",
     "ponder": false,
     "checks": [
       "Cleanroom 0.4.0 packaged addon creates native powered provider/CPU/storage/terminal nodes",
@@ -25,7 +25,7 @@
     "machine_iron_attempts": 40,
     "machine_gold_attempts": 10,
     "phase": 6,
-    "server_ticks": 16,
+    "server_ticks": 14,
     "fixture_chunks_forced": 4
   },
   "result": "FUNCTIONAL_PASS"

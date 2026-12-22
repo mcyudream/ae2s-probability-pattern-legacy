@@ -3,7 +3,7 @@
   "modid": "ae2s-probability-pattern-legacy",
   "name": "AE2S Probability Pattern Legacy",
   "github_repository": "mcyudream/ae2s-probability-pattern-legacy",
-  "release_tag": "v1.0.2",
+  "release_tag": "v1.0.3",
   "resource_namespace": "statpatterns",
   "minecraft": "1.12.2",
   "cleanroom_baseline": "0.4.0",
@@ -14,8 +14,8 @@
   "original_authors": "TaoLe-si",
   "original_repository": "https://github.com/TaoLe-si/Probability-Pattern",
   "status": "verified-cleanroom-0.4.0",
-  "verified_jar_sha256": "bc663fffdf69c8433a84fd31f9af8e7de5d0266b3e3985a2b83de47156a044c5",
+  "verified_jar_sha256": "ca38818c4b678b08546b25ca97ca828d9aa56e4e3060ac53b507f7ecc7d231b2",
   "verification_document": "verification/README.md",
-  "verified_main_source_sha256": "dbafb46d0f7449b10a735aecd0093c558174d186df7bbcfaf6c968d705539aab",
+  "verified_main_source_sha256": "116fd25183b89b2df5504ba49c07f57958359226060bc7908f67168a6e42d401",
   "main_source_hash_format": "SHA-256 of sorted src/main repo-relative paths, NUL, file bytes, NUL"
 }

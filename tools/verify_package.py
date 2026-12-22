@@ -32,12 +32,10 @@ def read_json(path):
 
 def verify_package(tag=None, require_verified_hash=False, require_runtime=False):
     identity = read_json(ROOT / "legacy-identity.json")
-    jars = [
-        jar for jar in (ROOT / "build/libs").glob(identity["modid"] + "-*.jar")
-        if not jar.stem.endswith(("-mcp", "-sources", "-javadoc"))
-    ]
-    require(len(jars) == 1, "Expected exactly one production jar")
-    jar = jars[0]
+    lock = read_json(ROOT / "dependency-lock.json")
+    version = identity["release_tag"].removeprefix("v")
+    jar = ROOT / "build/libs" / f"{identity['modid']}-{version}.jar"
+    require(jar.is_file(), "Missing production jar: " + jar.name)
     with ZipFile(jar) as archive:
         names = archive.namelist()
         metadata = json.loads(archive.read("mcmod.info"))[0]
@@ -51,7 +49,7 @@ def verify_package(tag=None, require_verified_hash=False, require_runtime=False)
                 "Minecraft 1.12.2 lowercase language files need pack format 3")
         main_class = archive.read("com/tz/statpatterns/StatPatternsMod.class")
         for value in (identity["modid"], identity["name"], "required-after:cleanroom@[0.4.0,)",
-                      "required-after:ae2@[1.1.0,1.2.0)", "after:ponder-legacy"):
+                      f"required-after:ae2@[{lock['ae2s']['version']}]", "after:ponder-legacy"):
             require(value.encode() in main_class, "Missing loader annotation value: " + value)
         require(b"required-after:ponder-legacy" not in main_class, "Ponder must be optional")
         for name in ("LICENSE", "NOTICE.md", "upstream-lock.json", "dependency-lock.json"):
@@ -86,7 +84,6 @@ def verify_package(tag=None, require_verified_hash=False, require_runtime=False)
 
     if require_runtime or require_verified_hash:
         summary = read_json(ROOT / "verification/summary.json")
-        lock = read_json(ROOT / "dependency-lock.json")
         require(summary["cleanroom"] == "0.4.0" and summary["artifact_sha256"] == actual,
                 "Runtime summary does not describe this jar on official Cleanroom 0.4.0")
         require(set(summary["scenarios"]) == set(VARIANTS), "Incomplete runtime scenario set")
@@ -108,7 +105,8 @@ def verify_package(tag=None, require_verified_hash=False, require_runtime=False)
             installed = runtime["jars"]
             require(installed.get(jar.name) == actual, "Runtime tested a different jar: " + variant)
             ae2s = lock["ae2s"]["runtime"]
-            require(installed.get(ae2s["file"]) == ae2s["sha256"], "Wrong AE2S jar: " + variant)
+            require(installed.get(ae2s["file"]) == ae2s["sha256"]
+                    and gameplay.get("ae2s") == lock["ae2s"]["version"], "Wrong AE2S runtime: " + variant)
             for optional in ("ponder", "crafttweaker"):
                 dependency = lock[optional]
                 if ponder:

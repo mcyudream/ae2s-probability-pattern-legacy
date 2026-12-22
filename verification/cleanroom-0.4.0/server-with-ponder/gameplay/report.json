@@ -2,7 +2,7 @@
   "result": "PASS",
   "cleanroom": "0.4.0",
   "java": "25.0.5",
-  "ae2s": "1.1.0+a47dfe029",
+  "ae2s": "1.2.6",
   "ponder": true,
   "checks": [
     "Cleanroom 0.4.0 packaged addon creates native powered provider/CPU/storage/terminal nodes",
